@@ -1,6 +1,6 @@
 # Build context: repo root (needs deploy/nginx).
 # Base images are pinned by digest (reproducible builds); Dependabot (.github/dependabot.yml) proposes updates.
-FROM node:26-alpine@sha256:40cd011b55415bc894e45b02fdd5a5dfde056921b7d23a64c74f80497af48797 AS build
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS build
 WORKDIR /app
 COPY web/package.json web/package-lock.json ./
 RUN npm ci
