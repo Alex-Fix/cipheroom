@@ -20,7 +20,7 @@
     "@angular/router": "^22.2.5",
     "@microsoft/signalr": "^11.0.0",
     "livekit-client": "^2.23.0",
-    "ng-zorro-antd": "^22.2.0",
+    "ng-zorro-antd": "^22.2.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.9.1"
   },
