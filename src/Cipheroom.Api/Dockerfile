@@ -1,6 +1,6 @@
 # Build context: repo root (needs global.json, Directory.*.props).
 # Base images are pinned by digest (reproducible builds); Dependabot (.github/dependabot.yml) proposes updates.
-FROM mcr.microsoft.com/dotnet/sdk:11.0@sha256:d50f6bd1a60bcc7a16eb0ea542e5663a7ddba5308a35f106c53e5c4465873831 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:0d99ebf1ccad15037b5c98c9fe8979d6b8dbac23812feae2277a0b277b5c5ffa AS build
 WORKDIR /src
 COPY global.json Directory.Build.props Directory.Packages.props ./
 # Project files first so restore is cached until dependencies change.
